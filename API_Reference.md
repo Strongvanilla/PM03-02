@@ -10,4 +10,4 @@
 
 **Request Body:**
 ```json
-{ "login": "admin", "password": "12345" }
+{ "login": "admin", "password": "admin123" }
